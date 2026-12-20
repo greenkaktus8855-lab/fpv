@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FPV Vision</string>
+
+    <string name="label_intensity">INTERFERENCE</string>
+    <string name="label_brightness">BRIGHTNESS</string>
+    <string name="label_contrast">CONTRAST</string>
+
+    <string name="btn_set">SET</string>
+    <string name="btn_fx_on">FX ON</string>
+    <string name="btn_fx_off">FX OFF</string>
+    <string name="btn_flip">FLIP</string>
+    <string name="cd_shutter">Take photo</string>
+
+    <string name="cam_rear">CAM REAR</string>
+    <string name="cam_front">CAM FRONT</string>
+
+    <string name="perm_text">Camera access is required to show the FPV feed.</string>
+    <string name="perm_grant">GRANT ACCESS</string>
+    <string name="perm_settings">OPEN SETTINGS</string>
+
+    <string name="photo_saved">Photo saved to Pictures/FPV Vision</string>
+    <string name="photo_failed">Could not save the photo</string>
+    <string name="storage_denied">Storage permission is needed to save photos on this Android version</string>
+    <string name="camera_error">Could not start the camera</string>
+    <string name="no_camera">No camera found on this device</string>
+</resources>

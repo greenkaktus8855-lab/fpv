@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FPV Vision</string>
+
+    <string name="label_intensity">ПОМЕХИ</string>
+    <string name="label_brightness">ЯРКОСТЬ</string>
+    <string name="label_contrast">КОНТРАСТ</string>
+
+    <string name="btn_set">НАСТР</string>
+    <string name="btn_fx_on">FX ВКЛ</string>
+    <string name="btn_fx_off">FX ВЫКЛ</string>
+    <string name="btn_flip">КАМЕРА</string>
+    <string name="cd_shutter">Сделать фото</string>
+
+    <string name="cam_rear">CAM ЗАДНЯЯ</string>
+    <string name="cam_front">CAM ФРОНТ</string>
+
+    <string name="perm_text">Для работы нужен доступ к камере.</string>
+    <string name="perm_grant">РАЗРЕШИТЬ</string>
+    <string name="perm_settings">ОТКРЫТЬ НАСТРОЙКИ</string>
+
+    <string name="photo_saved">Фото сохранено в Pictures/FPV Vision</string>
+    <string name="photo_failed">Не удалось сохранить фото</string>
+    <string name="storage_denied">Для сохранения фото на этой версии Android нужно разрешение на память</string>
+    <string name="camera_error">Не удалось запустить камеру</string>
+    <string name="no_camera">На устройстве не найдена камера</string>
+</resources>
